@@ -986,7 +986,7 @@
       </div>
       <div class="toggle-row">
         <div><b>Invert Pitch (Flight Stick)</b><div class="toggle-sub">Pull down on the stick to pitch nose up.</div></div>
-        <input type="checkbox" id="opt-invert-y" checked />
+        <input type="checkbox" id="opt-invert-y" />
       </div>
       <div class="toggle-row">
         <div><b>Gyroscope Tilt Steering (Mobile)</b><div class="toggle-sub">Tilt phone to bank and pitch when supported.</div></div>
@@ -1202,7 +1202,7 @@
     let selSkill = 'ROOKIE';
     let selWeather = 'AUTO';
 
-    const opts = { comms: true, mirrors: true, invertY: true, gyro: false, autoHints: true, volume: 0.65 };
+    const opts = { comms: true, mirrors: true, invertY: false, gyro: false, autoHints: true, volume: 0.65 };
 
     /* =========================================================================
        3. VOICE COMMS & 3D AUDIO
