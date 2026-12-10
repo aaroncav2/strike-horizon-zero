@@ -334,7 +334,7 @@
 
     #flight-topbar {
       min-height: 36px;
-      padding: 4px 8px;
+      padding: calc(env(safe-area-inset-top, 0px) + 4px) 8px 4px 8px;
       background: rgba(6, 12, 18, 0.94);
       border-bottom: 1px solid #1d443a;
       display: flex;
@@ -482,9 +482,9 @@
       position: absolute;
       left: 0;
       top: 76px;
-      bottom: 96px;
+      bottom: calc(env(safe-area-inset-bottom, 0px) + 116px);
       width: 42%;
-      z-index: 26;
+      z-index: 34;
       touch-action: none;
     }
     #stick-base {
@@ -586,8 +586,8 @@
     #action-cluster {
       position: absolute;
       right: 10px;
-      bottom: 102px;
-      z-index: 28;
+      bottom: calc(env(safe-area-inset-bottom, 0px) + 116px);
+      z-index: 35;
       display: flex;
       flex-direction: column;
       align-items: flex-end;
@@ -638,7 +638,7 @@
       position: absolute;
       left: 6px;
       right: 6px;
-      bottom: calc(env(safe-area-inset-bottom, 4px) + 4px);
+      bottom: calc(env(safe-area-inset-bottom, 0px) + 6px);
       height: 88px;
       display: grid;
       grid-template-columns: repeat(4, 1fr);
