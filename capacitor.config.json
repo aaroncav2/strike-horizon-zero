@@ -1,0 +1,13 @@
+{
+  "appId": "com.aaroncav2.strikehorizonzero",
+  "appName": "Strike Horizon: Zero",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#050B14",
+    "allowMixedContent": false
+  }
+}

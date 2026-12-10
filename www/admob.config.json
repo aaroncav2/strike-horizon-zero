@@ -1,0 +1,14 @@
+{
+  "environment": "testing",
+  "isTesting": true,
+  "bannerEnabled": false,
+  "interstitialPacing": {
+    "skipFirstTransition": true,
+    "minTransitionsBetweenAds": 2,
+    "minCooldownSeconds": 180
+  },
+  "android": {
+    "appId": "ca-app-pub-3940256099942544~3347511713",
+    "interstitialId": "ca-app-pub-3940256099942544/1033173712"
+  }
+}
