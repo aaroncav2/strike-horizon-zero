@@ -1,7 +1,7 @@
-# Google Play Store Listing — Strike Horizon: Zero
+# Google Play Store Listing — Horizon Vanguard
 
 ## App Identity
-- **App Name:** `Strike Horizon: Zero`
+- **App Name:** `Horizon Vanguard`
 - **Package ID:** `com.aaroncav2.strikehorizonzero`
 - **App or Game:** `Game`
 - **Category:** `Action` *(or `Simulation`)*
@@ -14,7 +14,7 @@
 `Pilot 4 aircraft across 16 alien worlds in 3D planetary flight combat.`
 
 ## Full Description
-Take command of Earth's expeditionary air wing in **Strike Horizon: Zero**, an offline-ready 3D planetary flight and tactical combat simulator built for mobile.
+Take command of Earth's expeditionary air wing in **Horizon Vanguard**, an offline-ready 3D planetary flight and tactical combat simulator built for mobile.
 
 Fly four distinct modern aircraft across 16 Solar System and exoplanet theaters—from the frozen canyons of Europa beneath Jupiter to the dust storms of Mars, the glowing cloud decks of Venus, the twin suns of Kepler-16b, the volcanic plains of Io, and the towering cliffs of Miranda.
 
@@ -26,7 +26,7 @@ Fly four distinct modern aircraft across 16 Solar System and exoplanet theaters�
 - **Full Mobile Flight Deck:** Live 3-camera side/rear PiP mirrors, radar & navigation displays, attitude/ILS indicator, one-tap Auto-Takeoff and Auto-Land, and an unobstructed cockpit with zero bottom banner ads.
 
 ## Release Notes (v1.0.0)
-- Initial release of Strike Horizon: Zero featuring 4 modern aircraft, 20 weapons, 16 planetary theaters, dynamic natural disasters, boss encounters, and AWACS voice comms.
+- Initial release of Horizon Vanguard featuring 4 modern aircraft, 20 weapons, 16 planetary theaters, dynamic natural disasters, boss encounters, and AWACS voice comms.
 
 ## Play Console Checkboxes (Exact Settings)
 - **App Access:** All functionality available without access restrictions
