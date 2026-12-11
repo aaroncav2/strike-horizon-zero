@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-APP_VERSION_CODE="2"
-APP_VERSION_NAME="2.0.0"
+APP_VERSION_CODE="3"
+APP_VERSION_NAME="3.0.0"
 
 VARS_FILE="android/variables.gradle"
 APP_GRADLE="android/app/build.gradle"
